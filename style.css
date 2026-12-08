@@ -1,0 +1,94 @@
+/* Kleuren en letters uit de app Ooit. Bricolage Grotesque staat in deze repo (SIL Open Font License). */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fonts/BricolageGrotesque.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --ink: #1E1A2B;
+  --body: #4A4458;
+  --muted: #6B6577;
+  --cream: #FBF6EE;
+  --surface: #FFFFFF;
+  --line: #DDD3C4;
+  --link: #1F7A6E;
+  --tomato: #D9472B;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #F4EEE5;
+    --body: #D0C9D9;
+    --muted: #A9A2B5;
+    --cream: #16131E;
+    --surface: #24202F;
+    --line: #3B3549;
+    --link: #6BCFBE;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--body);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.mark {
+  display: inline-block;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+.mark span { color: var(--tomato); }
+
+h1, h2, h3 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+h1 { font-size: 2.4rem; margin: 2rem 0 0.75rem; }
+h2 { font-size: 1.45rem; margin: 2.5rem 0 0.5rem; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 0.25rem; letter-spacing: -0.01em; }
+
+p, li { max-width: 36rem; }
+strong { color: var(--ink); }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+
+.lead { font-size: 1.15rem; color: var(--ink); }
+.date { color: var(--muted); font-size: 0.95rem; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.25rem 1.4rem;
+  margin: 2rem 0;
+}
+.card h2 { margin-top: 0; }
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+footer a { margin-right: 1.25rem; }
